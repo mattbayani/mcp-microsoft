@@ -1,0 +1,24 @@
+{
+  "github.copilot.chat.mcp.servers": {
+    "microsoft-learn": {
+      "type": "http",
+      "url": "https://learn.microsoft.com/api/mcp"
+    },
+    "business-central-api": {
+      "type": "http",
+      "url": "http://localhost:3333"
+    },
+    "bc-admin": {
+      "type": "http",
+      "url": "http://localhost:3000"
+    },
+    "al-go": {
+      "type": "http",
+      "url": "http://localhost:3500"
+    },
+    "bc-web-ui": {
+      "type": "http",
+      "url": "http://localhost:4040"
+    }
+  }
+}
